@@ -1,7 +1,7 @@
 
 #  Sahil Mobaidin
 
-Senior Software Engineer and open-source contributor with 8+ years of experience building high-performance web applications, developer tooling, and CLI workflow runtimes in Rust.
+Senior Software Engineer and open-source contributor with 8+ years of experience building high-performance web applications, developer tooling, and CLIs, workflow engines and runtimes in Rust.
 
 Experienced in JavaScript/TypeScript and Rust, with an interest in developer tooling, JS runtimes and functional programming.
 
