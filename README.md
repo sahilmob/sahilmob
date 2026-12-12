@@ -19,4 +19,11 @@ Experienced in JavaScript/TypeScript and Rust, with an interest in developer too
 - [Codemod #2147](https://github.com/codemod/codemod/pull/2147) — Replaced polling-based TUI updates with event-driven rendering, event coalescing, and performance regression tests.
 - [Codemod #2416](https://github.com/codemod/codemod/pull/2416) — Implemented bounded asynchronous workflow execution and cancellation, including pending host operations in the embedded JavaScript runtime.
 
+## Personal Projects
+- [Tiny WASM Runtime](https://github.com/sahilmob/tiny-wasm-runtime) — A Rust Implementation for a simple WASM runtime.
+- [Parser Combinator Library in Rust](https://github.com/sahilmob/parser-combinator-rust) - A Rust-based implementation for Parser combinators.
+- [Effect Fiber Visualizer](https://github.com/sahilmob/effect-v4-viz) - An interactive playground for exploring fiber supervision in Effect v4.
+- [RxJS From Scratch](https://github.com/sahilmob/rxjs-from-scratch) - An AI-assisted learning project exploring how observables, subscriptions, and operators work beneath the RxJS API.
+- [Signals From Scratch](https://github.com/sahilmob/preact-signals-from-scratch) - An AI-assisted learning project exploring fine-grained reactivity in TypeScript.
+
 [LinkedIn](https://www.linkedin.com/in/sahil-mobaidin)
